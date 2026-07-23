@@ -1,0 +1,206 @@
+<footer
+  class="bg-black text-neutral-400 font-sans pt-16 pb-8 px-4 sm:px-6 lg:px-8 border-t border-neutral-900"
+>
+  <div class="max-w-5xl mx-auto">
+    <!-- Top Section: Brand & Newsletter -->
+    <div
+      class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-neutral-800"
+    >
+      <!-- Brand column -->
+      <div class="md:col-span-5 space-y-4">
+        <span class="text-2xl font-black tracking-tighter text-white uppercase">
+          LETS BLOG<span class="text-neutral-500">.</span>
+        </span>
+        <p class="text-sm text-neutral-400 max-w-sm leading-relaxed">
+          A minimalist space dedicated to high-fidelity ideas, design systems,
+          and modern technology. Curated weekly for thoughtful creators.
+        </p>
+      </div>
+
+      <!-- Newsletter Column -->
+      <div class="md:col-span-7 space-y-4">
+        <span
+          class="block text-xs font-bold uppercase tracking-widest text-white"
+        >
+          Subscribe to our Dispatch
+        </span>
+        <form
+          method="POST"
+          action="{% url 'subscriber' %}"
+          class="flex flex-col sm:flex-row gap-3"
+        >
+          {% csrf_token %}
+          <input
+            type="email"
+            placeholder="Your email address"
+            class="w-full bg-neutral-900 border border-neutral-800 text-white placeholder-neutral-500 px-4 py-3 text-sm focus:outline-none focus:border-white transition-colors"
+            name="subscriber_email"
+            required
+          />
+          <button
+            type="submit"
+            class="bg-white hover:bg-neutral-200 text-black font-bold text-xs uppercase tracking-widest px-6 py-3 transition-colors shrink-0"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Middle Section: Navigation Links -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-12 text-sm">
+      <!-- Column 1: Explore -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">
+          Explore
+        </h4>
+        <ul class="space-y-2">
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Design</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Technology</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Minimalism</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Culture</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Platform -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">
+          Platform
+        </h4>
+        <ul class="space-y-2">
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Careers</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Writers</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Legal -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">
+          Legal
+        </h4>
+        <ul class="space-y-2">
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Privacy Policy</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Terms of Use</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Ad Choices</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Socials -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">
+          Follow
+        </h4>
+        <ul class="space-y-2">
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >X / Twitter</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >Instagram</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              class="hover:text-white transition-colors text-xs uppercase tracking-wider"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Section: Copyright -->
+    <div
+      class="border-t border-neutral-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+    >
+      <span class="text-xs text-neutral-600 uppercase tracking-widest">
+        &copy; 2026 LETS BLOG. All rights reserved.
+      </span>
+      <span class="text-xs text-neutral-600 uppercase tracking-widest">
+        Designed for the minimalists.
+      </span>
+    </div>
+  </div>
+</footer>

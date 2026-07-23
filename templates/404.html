@@ -1,0 +1,58 @@
+{% extends 'base.html' %} {% load static %} {% block main %}
+<!-- We include the Tailwind CDN inside this block to guarantee styles load even if local static files fail during your DEBUG test -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div
+  class="min-h-[65vh] bg-neutral-50 flex flex-col items-center justify-center px-4 py-16 font-sans"
+>
+  <div
+    class="max-w-xl w-full text-center space-y-8 bg-white p-8 md:p-12 border border-neutral-200 shadow-sm rounded-sm"
+  >
+    <!-- Animated / Creative Error Header -->
+    <div class="relative inline-block">
+      <h1
+        class="text-8xl md:text-9xl font-black tracking-tighter text-neutral-900 select-none leading-none"
+      >
+        404
+      </h1>
+      <span
+        class="absolute -bottom-2 right-2 bg-black text-white text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded-xs"
+      >
+        Lost in space
+      </span>
+    </div>
+
+    <!-- Message Layout -->
+    <div class="space-y-3 pt-4">
+      <h2
+        class="text-xl md:text-2xl font-bold text-neutral-900 uppercase tracking-wider"
+      >
+        This Page Does Not Exist
+      </h2>
+      <p class="text-sm text-neutral-500 max-w-sm mx-auto leading-relaxed">
+        The article or link you followed might have moved, or the URL contains a
+        typo. Let's get you back on track.
+      </p>
+    </div>
+
+    <!-- Redesigned Action Buttons -->
+    <div
+      class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto"
+    >
+      <a
+        href="{% url 'home' %}"
+        class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-black text-white text-xs font-bold uppercase tracking-widest hover:bg-neutral-800 transition-all duration-200 border border-black shadow-xs"
+      >
+        Go to Homepage
+      </a>
+
+      <button
+        onclick="history.back()"
+        class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-white text-neutral-900 text-xs font-bold uppercase tracking-widest hover:bg-neutral-50 transition-all duration-200 border border-neutral-300 shadow-xs"
+      >
+        Previous Page
+      </button>
+    </div>
+  </div>
+</div>
+{% endblock main %}

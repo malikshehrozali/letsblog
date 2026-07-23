@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block main %}
+    {% include 'components/main.html'  with hero_post=latest_post%}
+    {% include 'components/bloglist.html' %}
+{% endblock main %}
+    

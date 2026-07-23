@@ -1,0 +1,27 @@
+{% load static %} {% if hero_post %}
+
+<div class="m-auto py-5 relative h-screen -pt-5 bg-black">
+  <div class="absolute right-0 left-0 bottom-0 top-0">
+    <img
+      src="{{ hero_post.featured_image.url  }}"
+      alt="lets blog hero image"
+      class="h-screen object-center w-full opacity-40 grayscale contrast-125"
+    />
+  </div>
+  <div
+    class="absolute right-0 left-0 bottom-0 top-0 flex items-center justify-center text-center"
+  >
+    <div>
+      <h2 class="max-w-4xl text-5xl text-white font-bold mb-6">
+        {{hero_post.title}}
+      </h2>
+      <button
+        class="bg-white hover:border-2 hover:border-white text-black font-bold py-2 px-4 rounded-full"
+      >
+        <a href="{% url 'blog' hero_post.slug %}"> Read More </a>
+      </button>
+    </div>
+  </div>
+</div>
+
+{% endif %}

@@ -1,0 +1,41 @@
+<!-- templates/components/header.html -->
+<div
+  class="max-w-325 m-auto py-4 fixed top-5 shadow-lg shadow-white/20 right-0 left-0 z-999 bg-white rounded-2xl"
+>
+  <div class="flex items-center justify-between px-2">
+    <div class="">
+      <a href="{% url 'home' %}">
+        <h1 class="text-3xl font-bold">
+          Lets
+          <span class="bg-black rounded-2xl text-white px-2 py-2">Blog</span>
+        </h1>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-center gap-5">
+      {% if user.is_authenticated %}
+      <div
+        class="flex items-center bg-black rounded-full text-white font-semibold p-2"
+      >
+        <p>{{user.username|slice:"2"|upper }}</p>
+      </div>
+      <button
+        class="bg-black px-4 py-2 text-white font-medium rounded-2xl cursor-pointer hover:bg-white hover:border-2 hover:border-black hover:text-black transition-colors duration-300"
+      >
+        <a href="{%url 'logout'%}"> Logout </a>
+      </button>
+      {% endif %} {% if not user.is_authenticated %}
+      <button
+        class="border-2 px-4 py-2 rounded-2xl cursor-pointer transition-colors duration-300 hover:bg-black hover:text-white"
+      >
+        <a href="{%url 'login'%}"> Login </a>
+      </button>
+      <button
+        class="bg-black px-4 py-2 text-white font-medium rounded-2xl cursor-pointer hover:bg-white hover:border-2 hover:border-black hover:text-black transition-colors duration-300"
+      >
+        <a href="{%url 'register'%}"> Register </a>
+      </button>
+      {% endif %}
+    </div>
+  </div>
+</div>
